@@ -1,0 +1,53 @@
+# ========================
+# SENSITIVE — NEVER COMMIT
+# ========================
+
+# Environment variables (contains DB password, JWT secret, OAuth secrets)
+**/.env
+**/.env.*
+**/.env.local
+**/.env.production
+
+# Certificate private keys and client cert package
+**/certs/ca.key
+**/certs/ca.srl
+**/certs/server.key
+**/certs/server.csr
+**/certs/client.key
+**/certs/client.csr
+**/certs/client.pfx
+
+# Text files containing credentials and command history
+*.txt
+
+# Word documents
+*.docx
+
+# ========================
+# DEPENDENCIES & BUILD
+# ========================
+
+node_modules/
+dist/
+dist-ssr/
+.vite/
+
+# ========================
+# LOGS & RUNTIME ARTIFACTS
+# ========================
+
+*.log
+npm-debug.log*
+hs_err_pid*.log
+replay_pid*.log
+
+# Node binary artifact
+node
+
+# ========================
+# OS FILES
+# ========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
